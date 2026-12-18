@@ -1,0 +1,17 @@
+# secrets and environment
+.env
+.venv/
+
+# data: keep the folders, ignore the files
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# trained models
+models/*
+!models/.gitkeep
+
+# python cache
+__pycache__/
+*.pyc
